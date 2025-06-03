@@ -1,10 +1,16 @@
 const App = () => {
   return (
     <div>
-      <h1>Hello React</h1>
-      <p>This is a minimal React app.</p>
+      <h1>chatbot</h1>
     </div>
   );
 };
+
+<script>
+function sendMessage() {
+  // TODO
+}
+</script>
+
 
 ReactDOM.render(<App />, document.getElementById('root'));

@@ -1,16 +1,24 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>React App</title>
-  <link rel="stylesheet" href="styles.css">
+  <title>Chatbot for Fitness Advice</title>
+  <link rel="stylesheet" href="style.css"> 
 </head>
+
 <body>
-  <div id="root"></div>
+  <div class="chat-container">
+    <h1>Chatbot for Fitness Advice</h1>
+    <div id="messages"></div>
+    <div class="input">
+      <input type = "text"
+        id = "InputMessage"
+        placeholder="ask your fitness question here"
+      >
+      <button onclick="sendMessage()">send</button>
 
-  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
-  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
-  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    </div>
+  </div>
 
-  <script type="text/babel" src="script.js"></script>
+  <script src="script.js"></script> 
 </body>
 </html>
