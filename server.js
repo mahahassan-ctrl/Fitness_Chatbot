@@ -14,8 +14,8 @@ app.use(express.static(path.join(__dirname, "public")));
 function get_chatbot_response(user_message) {
   if (user_message.includes("hi")) {
     return "Hi!"
-  }}
-
+  }
+}
 
 // Basic route for the homepage
 app.get('/', (req, res) => {
