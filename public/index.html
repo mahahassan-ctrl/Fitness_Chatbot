@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html>
+
 <head>
   <title>Chatbot for Fitness Advice</title>
-  <link rel="stylesheet" href="style.css"> 
+  <link rel="stylesheet" href="style.css">
+  <script src="/socket.io/socket.io.js"></script>
 </head>
 
 <body>
@@ -10,15 +12,13 @@
     <h1>Chatbot for Fitness Advice</h1>
     <div id="messages"></div>
     <div class="input">
-      <input type = "text"
-        id = "InputMessage"
-        placeholder="ask your fitness question here"
-      >
+      <input type="text" id="InputMessage" placeholder="ask your fitness question here">
       <button onclick="sendMessage()">send</button>
 
     </div>
   </div>
 
-  <script src="script.js"></script> 
+  <script src="script.js"></script>
 </body>
+
 </html>
