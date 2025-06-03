@@ -1,16 +1,25 @@
 body {
-  margin: 0;
-  padding: 0;
-  height: 100vh;
-  background-color: #f0f0f0; 
+  font-family: Arial;
+  margin: 20px;
   display: flex;
-  justify-content: center;  
-  align-items: center;      
-  flex-direction: column;
-  font-family: sans-serif;
+  justify-content: center;
 }
 
+.chat-container {
+  width: 500px;
+}
 
 h1 {
-  color: #0066cc;
+  text-align: center;
+}
+
+#messages {
+  border: 3px solid #525252;
+  width: 500px;
+  height: 300px;
+  padding: 10px;
+  overflow-y: scroll;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+  border-radius: 5px;
 }

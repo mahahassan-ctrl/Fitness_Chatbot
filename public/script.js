@@ -1,8 +1,7 @@
 const App = () => {
   return (
     <div>
-      <h1>Hello React</h1>
-      <p>This is a minimal React app.</p>
+      <h1>chatbox</h1>
     </div>
   );
 };
