@@ -7,9 +7,18 @@ const App = () => {
 };
 
 <script>
-function sendMessage() {
-  // TODO
-}
+  const message = document.getElementById("messages");
+
+  function appendMessage(sender, text){
+        const msg = document.createElement("div");
+        msg.className = sender === "You" ? "user-message" : "bot-message";
+        msg.innerText = `${sender}: ${text}`;
+        messages.appendChild(msg);
+        messages.scrollTop = messages.scrollHeight;
+    
+  }
+
+
 </script>
 
 
