@@ -18,7 +18,10 @@ h1 {
 #messages {
   border: 3px solid #525252;
   width: 100%;
-  height: 50vh;
+  height: 400px;
+  background-color: black;
+  display: flex;
+  gap : 8px;
   padding: 10px;
   overflow-y: scroll;
   margin-bottom: 10px;
