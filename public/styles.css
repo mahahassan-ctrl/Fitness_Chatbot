@@ -21,7 +21,8 @@ h1 {
   height: 400px;
   background-color: black;
   display: flex;
-  gap : 8px;
+  flex-direction: column;
+  gap: 8px;
   padding: 10px;
   overflow-y: scroll;
   margin-bottom: 10px;
@@ -29,12 +30,13 @@ h1 {
   border-radius: 5px;
 }
 
+
 .input {
   display: flex;
 }
 
 input[type="text"] {
-  flex: auto;
+  flex: 1;
   padding: 5px;
   box-sizing: border-box;
 }
@@ -42,5 +44,18 @@ input[type="text"] {
 button {
   padding: 5px 10px;
   margin-left: 5px;
+}
+button:hover {
+  background-color: #487;
+}
+
+.user-message {
+  color: #aaf;
+  align-self: flex-end;
+}
+
+.bot-message {
+  color: #afa;
+  align-self: flex-start;
 }
 

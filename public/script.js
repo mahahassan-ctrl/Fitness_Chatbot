@@ -1,25 +1,25 @@
-const App = () => {
-  return (
-    <div>
-      <h1>chatbot</h1>
-    </div>
-  );
-};
+function sendMessage() {
+  const input = document.getElementById("InputMessage");
+  const messages = document.getElementById("messages");
 
-<script>
-  const message = document.getElementById("messages");
+  const userMessage = input.value.trim();
+  if (userMessage === "") return;
 
-  function appendMessage(sender, text){
-        const msg = document.createElement("div");
-        msg.className = sender === "You" ? "user-message" : "bot-message";
-        msg.innerText = `${sender}: ${text}`;
-        messages.appendChild(msg);
-        messages.scrollTop = messages.scrollHeight;
-    
-  }
+  // Show user's message
+  const userDiv = document.createElement("div");
+  userDiv.textContent = "You: " + userMessage;
+  userDiv.style.color = "white";
+  messages.appendChild(userDiv);
 
+  // Clear input
+  input.value = "";
 
-</script>
+  // Show bot's response
+  const botDiv = document.createElement("div");
+  botDiv.textContent = "Bot: Please wait for a response...";
+  botDiv.style.color = "lightgreen";
+  messages.appendChild(botDiv);
 
-
-ReactDOM.render(<App />, document.getElementById('root'));
+  // Scroll to bottom
+  messages.scrollTop = messages.scrollHeight;
+}
