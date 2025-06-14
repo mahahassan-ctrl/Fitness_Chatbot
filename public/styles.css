@@ -6,10 +6,12 @@ body {
 }
 
 .chat-container {
-  width: 100%;
-  max-width: 800px; 
-  padding: 0 10px;
+  background: rgba(0, 0, 0, 0.5); /* semi-transparent black */
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
 }
+
 
 h1 {
   text-align: center;
