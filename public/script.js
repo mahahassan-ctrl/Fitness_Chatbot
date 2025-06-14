@@ -23,3 +23,17 @@ function sendMessage() {
   // Scroll to bottom
   messages.scrollTop = messages.scrollHeight;
 }
+function appendMessage(sender, message) {
+  const messagesDiv = document.getElementById('messages');
+  const timestamp = new Date().toLocaleTimeString();
+
+  const messageElement = document.createElement('div');
+  messageElement.classList.add('message');
+  messageElement.innerHTML = `<strong>${sender}</strong>: ${message} <span class="timestamp">${timestamp}</span>`;
+
+  messagesDiv.appendChild(messageElement);
+  messagesDiv.scrollTop = messagesDiv.scrollHeight;
+}
+appendMessage("You", message);
+appendMessage("Bot", "Let me help with that! 💪"); // example reply
+
