@@ -1,3 +1,5 @@
+const socket = io();
+
 function sendMessage() {
   const input = document.getElementById("InputMessage");
   const messages = document.getElementById("messages");
@@ -5,35 +7,36 @@ function sendMessage() {
   const userMessage = input.value.trim();
   if (userMessage === "") return;
 
-  // Show user's message
-  const userDiv = document.createElement("div");
-  userDiv.textContent = "You: " + userMessage;
-  userDiv.style.color = "white";
-  messages.appendChild(userDiv);
+  // appending user's message
+  appendMessage("You", userMessage);
 
-  // Clear input
+  socket.emit("user-message", userMessage);
+
+  // clear input
   input.value = "";
-
-  // Show bot's response
-  const botDiv = document.createElement("div");
-  botDiv.textContent = "Bot: Please wait for a response...";
-  botDiv.style.color = "lightgreen";
-  messages.appendChild(botDiv);
-
-  // Scroll to bottom
-  messages.scrollTop = messages.scrollHeight;
 }
+
+// bot's response from server
+socket.on("bot-response", (message) => {
+  appendMessage("Bot", message);
+});
+
+// display messages with timestamp
 function appendMessage(sender, message) {
-  const messagesDiv = document.getElementById('messages');
+  const messagesDiv = document.getElementById("messages");
   const timestamp = new Date().toLocaleTimeString();
 
-  const messageElement = document.createElement('div');
-  messageElement.classList.add('message');
+  const messageElement = document.createElement("div");
+  messageElement.classList.add("message");
   messageElement.innerHTML = `<strong>${sender}</strong>: ${message} <span class="timestamp">${timestamp}</span>`;
+
+  // Differentiate user/bot visually
+  if (sender === "You") {
+    messageElement.style.color = "white";
+  } else {
+    messageElement.style.color = "lightgreen";
+  }
 
   messagesDiv.appendChild(messageElement);
   messagesDiv.scrollTop = messagesDiv.scrollHeight;
 }
-appendMessage("You", message);
-appendMessage("Bot", "Let me help with that! 💪"); // example reply
-

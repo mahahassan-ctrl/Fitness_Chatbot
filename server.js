@@ -15,7 +15,7 @@ app.use(express.static(path.join(__dirname, "public")));
 
 // Basic route for the homepage
 app.get('/', (req, res) => {
-  res.sendFile(path.join(__dirname, 'public', 'index.html'));
+  res.sendFile(path.join(__dirname, "public", "index.html"));
 });
 
 //Socket
