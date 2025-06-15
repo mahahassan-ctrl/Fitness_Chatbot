@@ -22,6 +22,9 @@ function get_chatbot_response(user_message) {
   else if (user_message.toLowerCase().includes("lower body")) {
     return "I will be glad to assist you with your lower body workout. What equipment do you have at your disposal?";
   }
+  else if (user_message.toLowerCase().includes("cardio")) {
+    return "I will be glad to assist you with your cardio workout. What equipment do you have at your disposal? Do you have a treadmill, stationary bike or stationary stairs?";
+  }
   return "I'm here to help with fitness advice!";
 
 }
