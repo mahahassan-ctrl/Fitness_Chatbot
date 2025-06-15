@@ -9,7 +9,6 @@ function sendMessage() {
 
   // appending user's message
   appendMessage("You", userMessage);
-
   socket.emit("user-message", userMessage);
 
   // clear input
@@ -27,15 +26,11 @@ function appendMessage(sender, message) {
   const timestamp = new Date().toLocaleTimeString();
 
   const messageElement = document.createElement("div");
+  messageElement.className = sender === "You" ? "user-message" : "bot-message";
   messageElement.classList.add("message");
-  messageElement.innerHTML = `<strong>${sender}</strong>: ${message} <span class="timestamp">${timestamp}</span>`;
-
-  // Differentiate user/bot visually
-  if (sender === "You") {
-    messageElement.style.color = "white";
-  } else {
-    messageElement.style.color = "lightgreen";
-  }
+  messageElement.innerHTML = `
+      <span>${message}</span>
+      <span class="timestamp">${timestamp}</span>`;
 
   messagesDiv.appendChild(messageElement);
   messagesDiv.scrollTop = messagesDiv.scrollHeight;
