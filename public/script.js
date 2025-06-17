@@ -1,6 +1,10 @@
 const socket = io();
 
 function sendMessage() {
+  if (!socket || !socket.connected) {
+    console.log("Connection not ready, please wait....");
+    return;
+  }
   const input = document.getElementById("InputMessage");
   const messages = document.getElementById("messages");
 
