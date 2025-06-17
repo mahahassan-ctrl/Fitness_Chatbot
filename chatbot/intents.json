@@ -1,0 +1,34 @@
+{
+    "greet": {
+        "keywords": [
+            "hi",
+            "hello",
+            "hey"
+        ],
+        "response": "Hello! I'm your fitness assistant. What would you like to work on today?"
+    },
+    "cardio": {
+        "keywords": [
+            "cardio",
+            "run",
+            "treadmill"
+        ],
+        "response": "Cardio is great! Try running for 30 minutes at a steady pace."
+    },
+    "strength": {
+        "keywords": [
+            "strength",
+            "muscle",
+            "lift"
+        ],
+        "response": "Strength training builds muscle. Would you like a workout plan?"
+    },
+    "diet": {
+        "keywords": [
+            "diet",
+            "nutrition",
+            "food"
+        ],
+        "response": "Eating well is essential! I can suggest a meal plan if you'd like."
+    }
+}
