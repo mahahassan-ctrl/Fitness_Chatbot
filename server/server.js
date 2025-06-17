@@ -1,4 +1,8 @@
-const fs = require("fs");
+const fs = require("fs")
+const path = require("path");
+const express = require("express");
+const http = require("http");
+const { Server } = require("socket.io")
 
 // Loading contents from file
 const intents = JSON.parse(fs.readFileSync(path.join(__dirname, "chatbot/intents.json"), "utf-8"));
@@ -14,12 +18,6 @@ function chatbot_response(message) {
   }
   return "I'm not sure I understand that. Can you rephrase?"
 }
-
-// server.js
-const express = require("express");
-const path = require("path");
-const http = require("http");
-const { Server } = require("socket.io")
 
 const app = express();
 const server = http.createServer(app);
@@ -41,7 +39,7 @@ io.on("connection", (socket) => {
     console.log("Received message:", message);
     const response = chatbot_response(message);
     console.log("Sending response:", response);
-    socket.emit("bot_response", response);
+    socket.emit("bot-response", response);
   });
 
   // Handling disconnections
@@ -52,6 +50,6 @@ io.on("connection", (socket) => {
 
 // Start the server
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => {
+server.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
 });
