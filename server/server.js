@@ -2,7 +2,7 @@ const fs = require("fs")
 const path = require("path");
 const express = require("express");
 const http = require("http");
-const { Server } = require("socket.io")
+const { Server } = require("socket.io");
 
 // Loading contents from file
 const intents = JSON.parse(fs.readFileSync(path.join(__dirname, "chatbot/intents.json"), "utf-8"));
