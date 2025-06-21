@@ -41,10 +41,12 @@ function appendMessage(sender, message) {
 
     const messageElement = document.createElement('div');
     messageElement.classList.add('message');
-    messageElement.innerHTML = <strong>${sender}</strong>: ${ message } <span class="timestamp">${timestamp}</span>;
+    messageElement.innerHTML = `<strong>${sender}</strong>: ${message} <span class="timestamp">${timestamp}</span>`;
 
     messagesDiv.appendChild(messageElement);
     messagesDiv.scrollTop = messagesDiv.scrollHeight;
 }
-appendMessage("You", message);
-appendMessage("Bot", "Let me help with that! 💪"); // example reply
+//could't open the webpage cuz message was not defined
+/*  appendMessage("You", message);
+    appendMessage("Bot", "Let me help with that! 💪"); // example reply
+*/
