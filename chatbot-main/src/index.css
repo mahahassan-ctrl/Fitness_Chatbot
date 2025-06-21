@@ -1,20 +1,22 @@
-*{
+* {
   margin: 0;
-  padding : 0;
+  padding: 0;
   box-sizing: border-box;
-  font-family: "Inter" , sans-serif;
+  font-family: "Inter", sans-serif;
 
 }
+
 body {
   width: 100%;
   display: flex;
   align-items: center;
-  justify-content : center;
+  justify-content: center;
   min-height: 100vh;
   background: linear-gradient(#F4F0FF, #DACDFF);
 }
 
 .chatbot-popup {
+  position: relative;
   width: 420px;
   overflow: hidden;
   background: #F4F0FF;
@@ -30,11 +32,13 @@ body {
   justify-content: space-between;
   background: #6d4fc2;
 }
+
 .chat-header .header-info {
   display: flex;
   gap: 10px;
   align-items: center;
 }
+
 .header-info svg {
   height: 35px;
   width: 35px;
@@ -44,28 +48,32 @@ body {
   background: #fff;
   border-radius: 50%;
 }
-.header-info .logo-text{
+
+.header-info .logo-text {
   color: #fff;
   font-size: 1.31rem;
   font-weight: 600;
 }
+
 .chat-header button {
-  height:40px;
-  width:40px;
-  border:none;
-  outline:none;
-  color:#fff;
-  cursor:pointer;
+  height: 40px;
+  width: 40px;
+  border: none;
+  outline: none;
+  color: #fff;
+  cursor: pointer;
   font-size: 1rem;
   padding-top: 2px;
   border-radius: 50%;
   margin-right: -10px;
-  background-color: #6d4fc2;
+  background: none;
   transition: 0.2 ease;
 }
+
 .chat-header button:hover {
   background-color: #6d4fc2;
 }
+
 .chat-body {
   display: flex;
   flex-direction: column;
@@ -74,42 +82,59 @@ body {
   overflow: auto;
   padding: 25px 22px;
 }
+
 .chat-body .message {
   display: flex;
   gap: 11px;
   align-items: center;
-
 }
-.chat-body .bot-message svg{
+
+.chat-body .bot-message svg {
   height: 35px;
   width: 35px;
   padding: 6px;
   flex-shrink: 0;
-  fill: #6d4fc2;
-  background: #604067;
+  fill:#fff;
+  align-self: flex-end;
+  margin-bottom: 2px;
+  background: #6d4fc2;
   border-radius: 50%;
 }
+
 .chat-body .message .message-text {
   padding: 12px 16px;
   max-width: 75%;
   word-wrap: break-word;
+  white-space: pre-line;
+  font-size: 0.95rem;
+}
 
+.chat-body .bot-message .message-text {
+  background: #fff;
+  border-radius: 13px 13px 13px 13px;
 }
-.chat-body .bot-message .message-text{
-  background: #6d4fc2;
-}
+
 .chat-body .user-message {
+  align-self: flex-end;
+  display: flex;
   background: #6d4fc2;
   flex-direction: column;
   align-items: flex-end;
+  border-radius: 13px 13px 13px 13px;
 }
+
 .chat-body .user-message .message-text {
-color: #fff;
+  color: #fff;
+  background: #6d4fc2;
+  border-radius: 13px 13px 13px 13px;
 }
+
 .chat-footer {
   position: absolute;
+  bottom: 0;
 }
+
 .chat-footer .chat-form {
   display: flex;
-  align-items: center ;
-}
+  align-items: center;
+} 
