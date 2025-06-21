@@ -26,7 +26,7 @@ const App = () => {
 
           <div className="message user-message">
             <p className="message-text">
-              dxnijubckjdnclo jncfencln
+              test:dxnijubckjdnclo jncfenclndxnijubckjdnclodxnijubckjdnclojncfenclndxnijubckjdnclodxnijncfenclndxnijubckjdnclodxni
             </p>
           </div>
         </div>
@@ -40,7 +40,7 @@ const App = () => {
               className="message-input"
               required
             />
-            <button className="material-symbols-rounded">Send</button>
+            <button className="material-symbols-rounded">send</button>
           </form>
         </div>
 
